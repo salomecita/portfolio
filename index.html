@@ -1,235 +1,199 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="Description"
-        content="Portafolio y hoja de vida de J. Eduardo, desarrollador magister en Ciencia de Datos">
-    <title>Portafolio | J.Eduardo</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Salomé | Creator</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #f5f7fa;
+    color: #1a1a1a;
+    overflow-x: hidden;
+}
+
+header {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(135deg, #eaf1f8, #d6e4f0);
+}
+
+h1 {
+    font-size: 55px;
+    color: #2c3e50;
+    animation: fadeIn 1.5s ease;
+}
+
+header p {
+    margin-top: 10px;
+    color: #5f6f81;
+    animation: fadeIn 2s ease;
+}
+
+.btn {
+    margin-top: 25px;
+    padding: 12px 25px;
+    border-radius: 30px;
+    background: #4a90e2;
+    border: none;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+    background: #357ABD;
+}
+
+.section {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.section h2 {
+    margin-bottom: 15px;
+    color: #2c3e50;
+}
+
+.section p {
+    color: #6b7c93;
+}
+
+.socials a {
+    display: inline-block;
+    margin: 10px;
+    padding: 12px 22px;
+    border-radius: 30px;
+    background: white;
+    border: 1px solid #d0dbe5;
+    text-decoration: none;
+    color: #2c3e50;
+    transition: 0.3s;
+}
+
+.socials a:hover {
+    background: #4a90e2;
+    color: white;
+    transform: translateY(-3px);
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    height: 250px;
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    transition: 0.3s;
+    position: relative;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #eaf1f8;
+    color: #6b7c93;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(15px);} 
+    to {opacity: 1; transform: translateY(0);} 
+}
+
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: 0.8s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+</style>
 </head>
 
 <body>
-    <header>
-        <nav>
-            <div>
-                <a href="#hero">JEduardo.dev</a>
-            </div>
-            <ul>
-                <li><a href="#about">Sobre mí</a></li>
-                <li><a href="#skills">Habilidades</a></li>
-                <li><a href="#experience">Experiencia</a></li>
-                <li><a href="#projects">Proyectos</a></li>
-                <li><a href="#education">Educación</a></li>
-                <li><a href="#contact">Contacto</a></li>
-            </ul>
-        </nav>
-    </header>
-    <main>
-        <section id="hero">
-            <div>
-                <p>Hola, soy</p>
-                <h1>J.Eduardo</h1>
-                <h2>Frontend Developer / Full Stack Developer / Software Engineer / Mgs. Data Cience</h2>
-                <p>
-                    Desarrollo Webs modernas, funcionales y centradas en el usuario. Me especializo en crear productos
-                    escalables con tecnologías como HTML, CSS, JavaScript, React y Node.js...
-                </p>
-            </div>
-        </section>
-        <section id="about">
-            <header>
-                <h2>Sobre mí</h2>
-            </header>
-            <article>
-                <p>
-                    Soy desarrollador con experiencia en construcción de interfaces interactivas, accesibles y de alto
-                    rendimiento. Me enfoco en productos digitales útiles, combinando lógica, diseño y buenas prácticas
-                    de
-                    desarrollo.
-                </p>
-                <p>
-                    He trabajo para empresas del sector innovador, en proyectos webs, dashboards, e-commerce,
-                    aplicaciones
-                    empresariales y productos digitales, colaborando con equipos multidisciplinarios.
-                    Actualmento soy docente de la UFPSO.
-                </p>
-            </article>
-        </section>
-        <section id="skills">
-            <header>
-                <h2>Habilidades</h2>
-            </header>
-            <div>
-                <article>
-                    <h3>Frontend</h3>
-                    <ul>
-                        <li>HTML5</li>
-                        <li>CSS3</li>
-                        <li>Javascript</li>
-                        <li>React / Vue / Angular/ Next</li>
-                    </ul>
-                </article>
-                <article>
-                    <h3>Backend</h3>
-                    <ul>
-                        <li>Node.js</li>
-                        <li>Python</li>
-                        <li>Goland</li>
-                    </ul>
-                </article>
-                <article>
-                    <h3>Bases de datos</h3>
-                    <ul>
-                        <li>MySQL</li>
-                        <li>PostgreSQL</li>
-                        <li>MongoDB</li>
-                        <li>Firebase</li>
-                    </ul>
-                </article>
-                <article>
-                    <h3>Herramientas</h3>
-                    <ul>
-                        <li>Git / GitHub</li>
-                        <li>Figma</li>
-                    </ul>
-                </article>
-            </div>
-        </section>
-        <section id="experience">
-            <header>
-                <h2>Experiencia</h2>
-            </header>
-            <article>
-                <h3>Frontend Developer - UFPSO</h3>
-                <p><strong>2020 - Actualidad</strong></p>
-                <p>
-                    Desarrollo de interfaces responsivas, optimización de rendimiento y colabocación con equipos de
-                    diseño y
-                    backend para lanzar nuevas funcionalidades.
-                </p>
-            </article>
-            <article>
-                <h3>Desarrollador Web Freelance</h3>
-                <p><strong>2020 - Actualidad</strong></p>
-                <p>
-                    Creación de sitios web corporativos, landing pages y tiendas online para clientes de distintos
-                    sectores,
-                    mejorando su experiencia digital hacia la inteligencia de negocio.
-                </p>
-            </article>
-        </section>
-        <section id="projects">
-            <header>
-                <h2>Proyectos destacados</h2>
-            </header>
 
-            <div>
-                <article>
-                    <img src="./assets/analytics_dashboard.png" alt="Captura del proyecto 1" />
-                    <h3>Dashboard de Analítica</h3>
-                    <p>
-                        Aplicación para visualización de métricas en tiempo real con autenticación,
-                        gráficos y panel administrativo.
-                    </p>
-                    <p><strong>Tecnologías:</strong> React, Node.js, MongoDB</p>
-                    <div>
-                        <a href="#">Demo</a>
-                        <a href="#">GitHub</a>
-                    </div>
-                </article>
+<header>
+    <h1>Salomé</h1>
+    <p>Creator • Lifestyle • Influencer</p>
+    <button class="btn" onclick="scrollToSection()">Explorar</button>
+</header>
 
-                <article>
-                    <img src="./assets/ecommerce.png" alt="Captura del proyecto 2" />
-                    <h3>E-commerce</h3>
-                    <p>
-                        Tienda virtual con catálogo, carrito de compras, pasarela de pago e interfaz
-                        optimizada para móvil.
-                    </p>
-                    <p><strong>Tecnologías:</strong> Next.js, Stripe, PostgreSQL</p>
-                    <div>
-                        <a href="#">Demo</a>
-                        <a href="#">GitHub</a>
-                    </div>
-                </article>
+<section class="section reveal" id="about">
+    <h2>Sobre mí</h2>
+    <p>Un espacio donde comparto mi estilos y momentos .</p>
+</section>
 
-                <article>
-                    <img src="./assets/landing.png" alt="Captura del proyecto 3" />
-                    <h3>Landing para SaaS</h3>
-                    <p>
-                        Diseño y desarrollo de una landing orientada a conversión con enfoque en UX,
-                        performance y SEO.
-                    </p>
-                    <p><strong>Tecnologías:</strong> HTML, CSS, JavaScript</p>
-                    <div>
-                        <a href="#">Demo</a>
-                        <a href="#">GitHub</a>
-                    </div>
-                </article>
-            </div>
-        </section>
-        <section id="education">
-            <header>
-                <h2>Educación y certificaciones</h2>
-            </header>
+<section class="section reveal">
+    <h2>Mis redes</h2>
+    <div class="socials">
+        <a href="https://www.tiktok.com/@salomecitaa__" target="_blank">TikTok</a>
+        <a href="https://www.instagram.com/salomecitaa_/" target="_blank">Instagram</a>
+    </div>
+</section>
 
-            <article>
-                <h3>Ingeniería de Sistemas</h3>
-                <p>Universidad UFPSO - 2013 - 2020</p>
-            </article>
+<section class="section reveal">
+    <h2>Contenido</h2>
+    <div class="gallery">
+        <div class="card"></div>
+        <div class="card"></div>
+        <div class="card"></div>
+        <div class="card"></div>
+    </div>
+</section>
 
-            <article>
-                <h3>Máster en Ciencia de Datos aplicada a la Inteligencia de Negocios</h3>
-                <p>Universidad Europea del Atlántico (UNEATLANTICO) - 2026</p>
-            </article>
+<footer>
+    © 2026 Salomé
+</footer>
 
-            <article>
-                <h3>Maestría en Ciencia de Datos aplicada a la Inteligencia de Negocios</h3>
-                <p>Universidad Internacional Iberoamericana - UNINI México (UNINI-MX) - 2026</p>
-            </article>
-        </section>
-        <section id="contact">
-            <header>
-                <h2>Contacto</h2>
-            </header>
+<script>
+function scrollToSection() {
+    document.getElementById('about').scrollIntoView({ behavior: 'smooth' });
+}
 
-            <p>
-                ¿Tienes una vacante, proyecto o colaboración en mente? Conversemos.
-            </p>
+window.addEventListener('scroll', reveal);
 
-            <ul>
-                <li><a href="mailto:designocana@email.com">designocana@gmail.com</a></li>
-                <li><a href="https://github.com/jewar21" target="_blank" rel="noopener noreferrer">GitHub</a></li>
-                <li><a href="www.linkedin.com/in/jeduardo-guerrod" target="_blank"
-                        rel="noopener noreferrer">LinkedIn</a>
-                </li>
-                <li><a href="https://www.instagram.com/wolfyissus/" target="_blank"
-                        rel="noopener noreferrer">Instagram</a></li>
-            </ul>
+function reveal() {
+    let reveals = document.querySelectorAll('.reveal');
 
-            <form action="#" method="post">
-                <div>
-                    <label for="name">Nombre</label>
-                    <input type="text" id="name" name="name" required />
-                </div>
+    for (let i = 0; i < reveals.length; i++) {
+        let windowHeight = window.innerHeight;
+        let elementTop = reveals[i].getBoundingClientRect().top;
+        let elementVisible = 100;
 
-                <div>
-                    <label for="email">Correo</label>
-                    <input type="email" id="email" name="email" required />
-                </div>
+        if (elementTop < windowHeight - elementVisible) {
+            reveals[i].classList.add('active');
+        }
+    }
+}
+</script>
 
-                <div>
-                    <label for="message">Mensaje</label>
-                    <textarea id="message" name="message" rows="5" required></textarea>
-                </div>
-
-                <button type="submit">Enviar mensaje</button>
-            </form>
-        </section>
-    </main>
-    <footer>
-        <p>&copy; 2026 J.Eduardo. Todos los derechos reservados.</p>
-    </footer>
 </body>
-
 </html>
